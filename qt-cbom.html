@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>zkAssess — Check Your Code Is Quantum-Ready. Without Showing Your Code to Anyone.</title>
+<title>QT-CBOM — Check Your Code Is Quantum-Ready. Without Showing Your Code to Anyone.</title>
 <link rel="icon" type="image/png" href="encrypt-logo.png">
-<meta name="description" content="zkAssess assesses codebases for quantum-vulnerable cryptography and issues a signed, redacted attestation — the source never leaves your trust boundary.">
+<meta name="description" content="QT-CBOM assesses codebases for quantum-vulnerable cryptography and issues a signed, redacted attestation — the source never leaves your trust boundary.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -405,7 +405,7 @@
 </head>
 <body>
 
-<div class="breadcrumb"><a href="index.html">Collatz Labs</a><span>/</span><span>zkAssess</span></div>
+<div class="breadcrumb"><a href="index.html">Collatz Labs</a><span>/</span><span>QT-CBOM</span></div>
 <header>
   <nav>
     <a href="index.html" class="logo"><img src="encrypt-logo.png" class="logo-mark-img" alt="Collatz Labs logo"> COLLATZ LABS</a>
@@ -414,7 +414,7 @@
         <button class="nav-drop-trigger" type="button" aria-expanded="false">Product <span class="caret">▾</span></button>
         <div class="dropdown">
           <div class="dropdown-inner">
-          <a href="zkassess.html" class="dropdown-item"><strong>zkAssess</strong><span class="d-desc">Quantum-readiness code scanner — live</span></a>
+          <a href="qt-cbom.html" class="dropdown-item"><strong>QT-CBOM</strong><span class="d-desc">Quantum-readiness code scanner — live</span></a>
           <a href="post-quantum-cryptography.html" class="dropdown-item"><strong>Post-Quantum Cryptography</strong><span class="d-desc">Hybrid &amp; Pure deployment — live</span></a>
           <div class="dropdown-divider"></div>
           <a href="entropy-source.html" class="dropdown-item"><strong>Entropy Source</strong><span class="d-desc">Software Entropy Source for Cryptographic Applications — live</span></a>
@@ -437,7 +437,7 @@
   <div class="wrap hero-inner">
     <div class="eyebrow">V-1.0 · Living Whitepaper · 2026</div>
     <h1>Check your code is<br>quantum-ready.<br><span class="accent">Without showing your code to anyone.</span></h1>
-    <p class="hero-sub">zkAssess scans your codebase for quantum-vulnerable and classically weak cryptography, then issues a signed, cryptographically committed attestation. The analysis runs entirely inside your trust boundary — only a redacted score ever leaves it.</p>
+    <p class="hero-sub">QT-CBOM scans your codebase for quantum-vulnerable and classically weak cryptography, then issues a signed, cryptographically committed attestation. The analysis runs entirely inside your trust boundary — only a redacted score ever leaves it.</p>
     <div class="hero-ctas">
       <a href="#cta" class="btn btn-primary">Request Access</a>
       <a href="#pricing" class="btn btn-secondary">See Pricing ↓</a>
@@ -450,8 +450,8 @@
       </div>
       <div class="demo-video-pane">
         <video class="demo-video" autoplay muted playsinline loop controls preload="auto" poster="demo-poster.jpg">
-          <source src="zkassess-demo.mp4" type="video/mp4">
-          Your browser doesn't support embedded video — <a href="zkassess-demo.mp4">download the demo</a> instead.
+          <source src="qt-cbom-demo.mp4" type="video/mp4">
+          Your browser doesn't support embedded video — <a href="qt-cbom-demo.mp4">download the demo</a> instead.
         </video>
       </div>
     </div>
@@ -466,7 +466,7 @@
     <div class="problem-grid">
       <div class="problem-card">
         <h4>Hidden risk, revealed</h4>
-        <p>zkAssess surfaces the quantum-vulnerable and classically weak cryptography that's already running in production — the risk you can't fix because no one's found it yet.</p>
+        <p>QT-CBOM surfaces the quantum-vulnerable and classically weak cryptography that's already running in production — the risk you can't fix because no one's found it yet.</p>
       </div>
       <div class="problem-card">
         <h4>Scattered pieces, one picture</h4>
@@ -478,7 +478,7 @@
       </div>
       <div class="problem-card">
         <h4>Continuous, not one-time</h4>
-        <p>Run zkAssess in CI on every commit, and your cryptographic inventory stays current instead of going stale the moment something changes.</p>
+        <p>Run QT-CBOM in CI on every commit, and your cryptographic inventory stays current instead of going stale the moment something changes.</p>
       </div>
     </div>
   </div>
@@ -492,7 +492,7 @@
       <div class="zk-emphasis-card">
         <div class="zk-emphasis-icon">0</div>
         <h3>We don't take your code. We don't take your data.</h3>
-        <p>zkAssess doesn't upload your repository, doesn't cache your source, and doesn't retain a copy anywhere on our side — because it never runs on our side. The scanner executes entirely inside <strong>your</strong> machine, <strong>your</strong> CI runner, or <strong>your</strong> TEE. The only thing that ever reaches us is a signed, redacted attestation: a score, which pattern IDs matched, and a cryptographic proof that each finding is real.</p>
+        <p>QT-CBOM doesn't upload your repository, doesn't cache your source, and doesn't retain a copy anywhere on our side — because it never runs on our side. The scanner executes entirely inside <strong>your</strong> machine, <strong>your</strong> CI runner, or <strong>your</strong> TEE. The only thing that ever reaches us is a signed, redacted attestation: a score, which pattern IDs matched, and a cryptographic proof that each finding is real.</p>
         <p>We can't leak what we never had. That's not a policy promise — it's the architecture.</p>
       </div>
       <div class="zk-emphasis-card">
@@ -533,7 +533,7 @@
   <div class="wrap">
     <div class="sec-label">02 · What We Look For</div>
     <h2>A checklist, not a guess.</h2>
-    <p class="sec-intro">"This codebase uses RSA" is a fact you can check. "This codebase is insecure" is a judgment call. zkAssess sticks to the checkable part: matching code against a public, versioned list — nothing guessed, nothing subjective.</p>
+    <p class="sec-intro">"This codebase uses RSA" is a fact you can check. "This codebase is insecure" is a judgment call. QT-CBOM sticks to the checkable part: matching code against a public, versioned list — nothing guessed, nothing subjective.</p>
 
     <div class="table-wrap">
       <table>
@@ -604,7 +604,7 @@
   <div class="wrap">
     <div class="sec-label">04 · Beyond the Scanner</div>
     <h2>Automated scanning finds patterns. Some risk only a human audit can find.</h2>
-    <p class="sec-intro">zkAssess is deterministic pattern matching — it tells you what cryptography exists and where. It doesn't evaluate whether your protocol architecture is sound, whether your threat model is tight, or whether an implementation faithfully realizes its design. For that, engagements are led by a senior cryptography expert, not a scanner report.</p>
+    <p class="sec-intro">QT-CBOM is deterministic pattern matching — it tells you what cryptography exists and where. It doesn't evaluate whether your protocol architecture is sound, whether your threat model is tight, or whether an implementation faithfully realizes its design. For that, engagements are led by a senior cryptography expert, not a scanner report.</p>
 
     <div class="svc-grid">
       <div class="svc-card">
@@ -640,7 +640,7 @@
     </div>
 
     <div class="svc-banner">
-      <p>Run zkAssess to build your <strong>cryptographic inventory</strong> continuously in CI. Bring in a design-level audit when you need someone to challenge the architecture and threat model behind it — not just list what's in the code.</p>
+      <p>Run QT-CBOM to build your <strong>cryptographic inventory</strong> continuously in CI. Bring in a design-level audit when you need someone to challenge the architecture and threat model behind it — not just list what's in the code.</p>
       <a href="contact.html" class="btn btn-secondary">Talk to us about an audit →</a>
     </div>
   </div>
@@ -757,12 +757,12 @@
       </div>
       <div class="footer-col">
         <h5>Contact</h5>
-        <div>pro.shaurya010@gmail.com</div>
+        <div>labscollatz@gmail.com</div>
         <a href="contact.html">Request a briefing</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 zkAssess. Whitepaper V-1.0, 2026.</span>
+      <span>© 2026 QT-CBOM. Whitepaper V-1.0, 2026.</span>
       <span>pattern_set_version 2026.07.1</span>
     </div>
   </div>

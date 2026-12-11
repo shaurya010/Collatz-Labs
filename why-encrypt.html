@@ -177,8 +177,8 @@
         <button class="nav-drop-trigger" type="button" aria-expanded="false">Product <span class="caret">▾</span></button>
         <div class="dropdown">
           <div class="dropdown-inner">
-          <a href="zkassess.html" class="dropdown-item">
-            <strong>zkAssess</strong>
+          <a href="qt-cbom.html" class="dropdown-item">
+            <strong>QT-CBOM</strong>
             <span class="d-desc">Quantum-readiness code scanner — live</span>
           </a>
           <a href="post-quantum-cryptography.html" class="dropdown-item">
@@ -232,7 +232,7 @@
         <div class="pd-step"><div class="pd-num">01</div><span class="pd-tag live">Live</span></div>
         <div>
           <h4>Analyze — with a zero-knowledge assessment</h4>
-          <p>zkAssess scans your code for quantum-vulnerable and classically weak cryptography the same way any cryptographic inventory tool would — except the analysis runs entirely inside your own boundary. No privacy problem, because your source code never leaves your machine or CI runner.</p>
+          <p>QT-CBOM scans your code for quantum-vulnerable and classically weak cryptography the same way any cryptographic inventory tool would — except the analysis runs entirely inside your own boundary. No privacy problem, because your source code never leaves your machine or CI runner.</p>
           <ul class="pd-features">
             <li>Deterministic, versioned pattern detection — reproducible, not a judgment call</li>
             <li>Redacted, signed attestation only — never the underlying code</li>
@@ -244,7 +244,7 @@
         <div class="pd-step"><div class="pd-num">02</div><span class="pd-tag live">Live</span></div>
         <div>
           <h4>Decide — Hybrid Post-Quantum Cryptography or Pure Post-Quantum Cryptography</h4>
-          <p>What zkAssess finds, plus your own constraints — legacy clients you can't break, compliance deadlines, risk tolerance — decides which path fits. Most organizations don't choose once; they choose per system.</p>
+          <p>What QT-CBOM finds, plus your own constraints — legacy clients you can't break, compliance deadlines, risk tolerance — decides which path fits. Most organizations don't choose once; they choose per system.</p>
           <ul class="pd-features">
             <li><a href="post-quantum-cryptography.html#hybrid" style="color:var(--gold);">Hybrid Post-Quantum Cryptography</a>: classical and post-quantum algorithms run together, so both must be broken to compromise a session</li>
             <li><a href="post-quantum-cryptography.html#pure" style="color:var(--gold);">Pure Post-Quantum Cryptography</a>: a full replacement, suited to new systems and regimes like CNSA 2.0 that expect it eventually</li>
@@ -255,7 +255,7 @@
         <div class="pd-step"><div class="pd-num">03</div><span class="pd-tag live">Live</span></div>
         <div>
           <h4>Replace</h4>
-          <p>Roll out the chosen algorithms across your systems — replacing the quantum-vulnerable primitives zkAssess flagged, one system at a time.</p>
+          <p>Roll out the chosen algorithms across your systems — replacing the quantum-vulnerable primitives QT-CBOM flagged, one system at a time.</p>
           <ul class="pd-features">
             <li>Staged rollout, matched to the path chosen in step two</li>
             <li>No quantum-vulnerable primitive left unaccounted for</li>
@@ -269,7 +269,7 @@
           <p>Validate the replacement against real traffic and workloads — not just a lab environment — and finalize the migration with a documented, auditable trail.</p>
           <ul class="pd-features">
             <li>Compatibility testing against clients that don't yet support Post-Quantum Cryptography</li>
-            <li>Sign-off against the same compliance profile zkAssess scored against</li>
+            <li>Sign-off against the same compliance profile QT-CBOM scored against</li>
           </ul>
         </div>
       </div>
@@ -342,7 +342,7 @@
     <div class="zk-callout">
       <h3>The privacy problem most scanners create</h3>
       <p>A traditional code scanner needs to read your source to find weak cryptography — which means a vendor, auditor, or automated tool now has full visibility into your codebase, business logic, and anything sensitive it contains.</p>
-      <p>zkAssess resolves this the same way modern privacy-preserving protocols resolve any "prove a fact without revealing the data" problem: the scan runs inside your own boundary, and only a signed, redacted attestation — the score, which patterns matched, cryptographic proof that each finding is real — ever leaves it. Your code is never the thing that crosses the line.</p>
+      <p>QT-CBOM resolves this the same way modern privacy-preserving protocols resolve any "prove a fact without revealing the data" problem: the scan runs inside your own boundary, and only a signed, redacted attestation — the score, which patterns matched, cryptographic proof that each finding is real — ever leaves it. Your code is never the thing that crosses the line.</p>
     </div>
   </div>
 </section>
@@ -351,7 +351,7 @@
   <div class="wrap" style="text-align:center;">
     <div class="sec-label" style="text-align:center;">Get Started</div>
     <h2>Start with the inventory. Everything else follows from it.</h2>
-    <p class="sec-intro">Every product on this path — zkAssess, Hybrid Post-Quantum Cryptography, Pure Post-Quantum Cryptography — is live today.</p>
+    <p class="sec-intro">Every product on this path — QT-CBOM, Hybrid Post-Quantum Cryptography, Pure Post-Quantum Cryptography — is live today.</p>
     <div class="hero-ctas">
       <a href="index.html#products" class="btn btn-primary">Explore Product</a>
       <a href="contact.html" class="btn btn-secondary">Talk to Us</a>
@@ -368,7 +368,7 @@
       </div>
       <div class="footer-col">
         <h5>Product</h5>
-        <a href="zkassess.html">zkAssess</a>
+        <a href="qt-cbom.html">QT-CBOM</a>
         <a href="post-quantum-cryptography.html">Post-Quantum Cryptography</a>
         <a href="entropy-source.html">Entropy Source</a>
         <a href="entropy-tester.html">Entropy Tester</a>
@@ -384,13 +384,13 @@
       </div>
       <div class="footer-col">
         <h5>Contact</h5>
-        <div>pro.shaurya010@gmail.com</div>
+        <div>labscollatz@gmail.com</div>
         <a href="contact.html">Request a briefing</a>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© 2026 Collatz Labs. All products built on the same trust-boundary protocol.</span>
-      <span>zkAssess whitepaper v0.2</span>
+      <span>QT-CBOM whitepaper v0.2</span>
     </div>
   </div>
 </footer>
